@@ -1,0 +1,9 @@
+It is known that {target_company} is a {rel_type} of {source_company}.
+The following document is {text_type} about {target_company}.
+What is the implication of this {text_type} on {source_company}'s
+next-quarter {ROA/Risk/Returns}? Please make inference only based on the
+contents of this article. Please assign a rating of 1 (significantly
+negative), 2 (negative), 3 (neutral), 4 (positive), and 5
+(significantly positive), and give a one-sentence explanation.
+Please provide your answer as a valid JSON object with a numeric
+score and a brief explanation.

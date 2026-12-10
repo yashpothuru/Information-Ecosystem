@@ -1,0 +1,50 @@
+{
+  "data_kind": "research",
+  "data_as_of": "2026-12-10T00:00:00Z",
+  "outcomes": ["roa", "volatility", "return"],
+  "model": {
+    "name": "openai/gpt-oss-20b",
+    "revision": "REPLACE_WITH_EXACT_CHECKPOINT_REVISION",
+    "knowledge_cutoff": "2024-06-30T23:59:59Z",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "api_key_env": "LLM_API_KEY",
+    "inference": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "seed": 42,
+      "max_tokens": 2048,
+      "reasoning_effort": "medium"
+    }
+  },
+  "forecast": {
+    "window_basis": "target_quarter",
+    "estimation_lag_quarters": 1,
+    "min_train_firms": 30,
+    "min_test_firms": 10
+  },
+  "windows": [
+    {
+      "id": "2024Q4",
+      "label": "2024Q4 (post-cutoff)",
+      "start": "2024Q4",
+      "end": "2024Q4"
+    },
+    {
+      "id": "2025_2026Q1",
+      "label": "2025-2026Q1 (post-cutoff)",
+      "start": "2025Q1",
+      "end": "2026Q1"
+    }
+  ],
+  "provenance": {
+    "manuscript": "Information_Ecosystem (29).pdf",
+    "table": "Table 8, Panel B, two post-cutoff data rows",
+    "pdf_page": 58,
+    "printed_page": 57,
+    "window_basis_status": "Realized-outcome quarter; confirmed by the author on 2026-12-10.",
+    "inference_settings_status": "Operational defaults, not verified historical settings.",
+    "backend": "RECORD_BACKEND_AND_VERSION",
+    "hardware": "RECORD_HARDWARE",
+    "data_vintage": "RECORD_SOURCE_DATA_VINTAGE"
+  }
+}

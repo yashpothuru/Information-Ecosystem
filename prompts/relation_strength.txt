@@ -1,0 +1,12 @@
+On a scale from 1 to 5, how would you assess the strength of the
+relationship between {source_company} and {target_company} in
+{year} {quarter}, considering they are categorized as {rel_type}?
+
+Please provide your response as a valid JSON object that includes:
+a numeric score (1 = extremely weak, 2 = weak, 3 = moderate,
+4 = strong, 5 = extremely strong), and a brief explanation that
+justifies the score based on their business relationship and context.
+
+Provide your output in valid JSON with the keys:
+'Strength': <1-5>,
+'Explanation': '<brief explanation>'
