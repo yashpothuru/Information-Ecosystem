@@ -1,5 +1,9 @@
 # Beyond the Firm: Post-Cutoff Out-of-Sample Tests
 
+## Working Paper
+
+The latest version of the working paper, *Beyond the Firm: The Information Ecosystem of the Corporation*, is available on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7598660).
+
 This repository contains the code for post-cutoff prediction in *Beyond the Firm: The Information Ecosystem of the Corporation*.
 It asks whether disclosures by a firm's suppliers, customers, and competitors
 help predict its profitability, volatility, and returns after the language
